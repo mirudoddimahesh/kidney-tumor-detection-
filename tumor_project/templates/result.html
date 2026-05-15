@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+        <div class="card shadow p-4 text-center">
+
+            <h4 class="mb-4">Diagnosis Result</h4>
+
+            <img src="{{ image_url }}" class="img-fluid rounded result-img mb-3" style="max-height:300px">
+
+            {% if result == "Tumor" %}
+                <div class="result-bad">
+                    <h5>⚠ Tumor Detected</h5>
+                </div>
+            {% else %}
+                <div class="result-good">
+                    <h5>✔ Healthy CT Scan</h5>
+                </div>
+            {% endif %}
+
+            <p class="mt-3 text-muted">
+                Confidence: <strong>{{ confidence }}%</strong>
+            </p>
+
+            <a href="/upload/" class="btn btn-primary mt-3">Analyze Another Scan</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+        <div class="card shadow p-5 text-center">
+            <h4 class="mb-3">Upload CT Scan</h4>
+            <p class="text-muted">Supported formats: JPG, PNG</p>
+
+            <form method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+                <input type="file" name="ct_image" class="form-control mb-4" required>
+                <button class="btn btn-success w-100">Analyze</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

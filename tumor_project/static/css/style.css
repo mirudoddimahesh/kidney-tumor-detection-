@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(135deg, #eef2f7, #f9fbfd);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card styling */
+.card {
+    border-radius: 16px;
+    border: none;
+    animation: fadeUp 0.8s ease-in-out;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loader animation */
+.loader {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #dbe4f0;
+    border-top: 6px solid #0d6efd;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Result badge */
+.result-good {
+    background: #e6f9f0;
+    color: #0f5132;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.result-bad {
+    background: #fdecea;
+    color: #842029;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Image hover */
+.result-img {
+    transition: transform 0.3s ease;
+}
+
+.result-img:hover {
+    transform: scale(1.03);
+}

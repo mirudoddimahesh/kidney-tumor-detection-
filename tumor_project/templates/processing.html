@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6 text-center">
+        <div class="card shadow p-5">
+            <div class="loader mb-4"></div>
+            <h5>Analyzing CT Scan</h5>
+            <p class="text-muted">AI models are processing the image</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    setTimeout(() => {
+        window.location.href = "/result/";
+    }, 3000);
+</script>
+{% endblock %}
